@@ -1,0 +1,139 @@
+{
+  "data": "synthetic recordings only; not a measure of accuracy on real recordings",
+  "matching": {
+    "max_distance_px": 5.0,
+    "max_frame_error": 3
+  },
+  "settings": {
+    "recordings_train_val_test": [
+      40,
+      8,
+      30
+    ],
+    "training_steps": 400,
+    "base_channels": 8,
+    "levels": 4,
+    "seed": 0,
+    "synthetic": {
+      "frames": 32,
+      "size": 128,
+      "events": [
+        6,
+        12
+      ],
+      "contrast": [
+        0.8,
+        2.0
+      ],
+      "core_sigma": [
+        1.2,
+        2.0
+      ],
+      "noise_std": 50.0,
+      "edge_frames": 8,
+      "margin": 10
+    }
+  },
+  "parameters": {
+    "fcn_3d": 21313,
+    "res_unet_3d": 360392
+  },
+  "test_results": {
+    "step_response": {
+      "threshold": 2.0,
+      "validation_f1": 0.5652173913043478,
+      "precision": 0.5973451327433629,
+      "recall": 0.4856115107913669,
+      "f1": 0.5357142857142857,
+      "true_positives": 135,
+      "detections": 226,
+      "events": 278
+    },
+    "random_forest": {
+      "threshold": 0.5500000000000002,
+      "validation_f1": 0.7514450867052023,
+      "precision": 0.6182336182336182,
+      "recall": 0.7805755395683454,
+      "f1": 0.6899841017488076,
+      "true_positives": 217,
+      "detections": 351,
+      "events": 278
+    },
+    "fcn_3d": {
+      "threshold": 0.9500000000000003,
+      "validation_f1": 0.8299319727891157,
+      "precision": 0.8515625,
+      "recall": 0.7841726618705036,
+      "f1": 0.8164794007490637,
+      "true_positives": 218,
+      "detections": 256,
+      "events": 278
+    },
+    "res_unet_3d": {
+      "threshold": 0.9500000000000003,
+      "validation_f1": 0.8456375838926175,
+      "precision": 0.896,
+      "recall": 0.8057553956834532,
+      "f1": 0.8484848484848485,
+      "true_positives": 224,
+      "detections": 250,
+      "events": 278
+    }
+  },
+  "training_history": {
+    "fcn_3d": [
+      {
+        "step": 80,
+        "loss": 1.0037142924964428,
+        "score": 0.7529411764705882
+      },
+      {
+        "step": 160,
+        "loss": 0.9712028615176678,
+        "score": 0.7730061349693251
+      },
+      {
+        "step": 240,
+        "loss": 0.9343732394278049,
+        "score": 0.8
+      },
+      {
+        "step": 320,
+        "loss": 0.8635612018406391,
+        "score": 0.8299319727891157
+      },
+      {
+        "step": 400,
+        "loss": 0.8230806134641171,
+        "score": 0.8299319727891157
+      }
+    ],
+    "res_unet_3d": [
+      {
+        "step": 80,
+        "loss": 1.0146690979599953,
+        "score": 0.7142857142857143
+      },
+      {
+        "step": 160,
+        "loss": 0.9663072437047958,
+        "score": 0.8289473684210527
+      },
+      {
+        "step": 240,
+        "loss": 0.8932656735181809,
+        "score": 0.8456375838926175
+      },
+      {
+        "step": 320,
+        "loss": 0.7265108533203601,
+        "score": 0.8344370860927153
+      },
+      {
+        "step": 400,
+        "loss": 0.6380546022206545,
+        "score": 0.825
+      }
+    ]
+  }
+}

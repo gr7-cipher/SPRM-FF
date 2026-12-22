@@ -1,0 +1,46 @@
+{
+  "dataset": "200nm",
+  "method": "multi-scale step response with local z-score threshold",
+  "frames": 306,
+  "events": 260,
+  "high_confidence": 165,
+  "medium_confidence": 88,
+  "low_confidence": 7,
+  "events_with_non_positive_step": 1,
+  "mean_confidence": 0.3577293279717352,
+  "mean_step_height": 52.88187050567393,
+  "mean_peak_step": 51.23518095059315,
+  "noise": {
+    "temporal_noise_std": 9.201379859433189,
+    "temporal_noise_mean_abs": 7.247083159845412,
+    "filtered_std_mean": 7.954487618486555,
+    "snr_db": 2.836310865925782,
+    "mean_intensity": 1274.2485973742985,
+    "min_intensity": 216.0,
+    "max_intensity": 4080.0
+  },
+  "config": {
+    "background_frames": 5,
+    "drift_order": 2,
+    "highpass_sigma": 50.0,
+    "temporal_smoothing": 3,
+    "step_window": 7,
+    "scales": [
+      1.0,
+      1.5,
+      2.0
+    ],
+    "local_sigma": 30.0,
+    "z_threshold": 3.0,
+    "min_step_height": 40.0,
+    "edge_margin": 5,
+    "min_region_px": 3,
+    "max_region_px": 300,
+    "min_extent": 0.1,
+    "min_step_quality": null,
+    "merge_distance_px": null,
+    "merge_frames": 3,
+    "high_confidence": 0.3,
+    "medium_confidence": 0.1
+  }
+}

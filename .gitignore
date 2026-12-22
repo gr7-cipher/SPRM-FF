@@ -1,0 +1,39 @@
+# Raw recordings and earlier outputs (see data/README.md)
+/NewData/
+/data/*
+!/data/README.md
+*.tif
+*.tiff
+
+# Earlier version of the code and its outputs, kept locally only
+/original_code/
+/results/40nm/
+/results/80nm/
+/results/100nm/
+/results/200nm/
+/results/*.png
+/results/*.mp4
+/results/quantification_report.csv
+/results/run_summary.json
+
+# Manuscript files
+*.doc
+*.docx
+*.pdf
+
+# Large outputs
+*.mp4
+*.pt
+*.pth
+
+# Python and system files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+.DS_Store

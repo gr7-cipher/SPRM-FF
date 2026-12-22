@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SPRM-FF: single-particle detection in surface plasmon resonance microscopy"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Rjoub
+    given-names: Gaith
+    affiliation: "Department of Computer Information Systems, Jordan University of Science and Technology"
+repository-code: "https://github.com/gr7-cipher/SPRM-FF"
